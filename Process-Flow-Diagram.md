@@ -15,3 +15,5 @@ This data is then combined, currently in an Excel spreadsheet, but with intentio
 ### 3. Visualization
 
 The resulting calculated carbon emissions for a company are then presented via a PowerBI dashboard. This visualizes the data and allows the customer to easily comprehend their carbon emissions
+
+![Initial Process Flow Diagram](https://github.com/JorgiEagle/Green_Geek_Gods_Reboot/blob/main/docs/images/ggg_process_flow_initial.drawio.png)
