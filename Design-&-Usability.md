@@ -11,6 +11,8 @@ Accessibility considerations taken:
 * Check that your report page works for users with color vision deficiency.
 * Add descriptive, purposeful titles to charts.
 
+Screenshot 1 - Dashboard with highly contrasting colours
 ![Screenshot of dashboard with highly contrasting colours](https://github.com/JorgiEagle/Green_Geek_Gods_Reboot/blob/main/docs/images/ggg_sustainability_dashboard.PNG)
 
+Screenshot 1 - Dashboard with Microsoft's highly contrasting colours feature
 ![Screenshot of dashboard with Microsoft's highly contrasting colour feature](https://github.com/JorgiEagle/Green_Geek_Gods_Reboot/blob/main/docs/images/ggg_sustainability_dashboard_highly_contrasted.PNG)
